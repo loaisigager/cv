@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>German Loáisiga Medina · CV</title>
+<meta name="description" content="Software developer: Python, PHP, SQL and AI. Managua, Nicaragua, 100% remote.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hoja">
+<aside>
+  <div class="foto"><img src="foto.jpg" alt="German Loáisiga Medina"></div>
+
+  <h3>Contact</h3>
+  <p>Managua, Nicaragua (UTC−6)</p>
+  <p><a href="https://github.com/loaisigager">github.com/loaisigager</a></p>
+
+  <h3>Availability</h3>
+  <ul>
+    <li>✓ Immediately</li>
+    <li>✓ 100% remote, contract</li>
+    <li>✓ Own computer and high-speed internet</li>
+    <li>✓ Self-directed and deadline-driven</li>
+  </ul>
+
+  <h3>Languages</h3>
+  <p><b>Spanish:</b> native (Latin America); technical writing</p>
+  <p><b>English:</b> advanced technical reading; beginner–intermediate conversation</p>
+
+  <h3>Tech stack</h3>
+  <p><b>Languages:</b> Python, PHP 8, JavaScript / TypeScript, SQL</p>
+  <p><b>Backend:</b> Laravel 13, Livewire, FastAPI, REST APIs, queues, WebSockets</p>
+  <p><b>Frontend:</b> React, Next.js, Tailwind CSS, Alpine.js</p>
+  <p><b>Databases:</b> PostgreSQL, SQLite (FTS5), MySQL</p>
+  <p><b>AI:</b> Claude API, Claude Code, LLM evaluation, RAG (FAISS), vision models, llama.cpp, Ollama, Groq, Workers AI</p>
+  <p><b>Testing:</b> Pest / PHPUnit, pytest, Vitest, PHPStan, mutation testing</p>
+  <p><b>Deployment:</b> Nix / devenv, Cloudflare Workers (D1, KV), GitHub Actions, Caddy, ngrok, Linux, Git</p>
+  <p><b>Networks &amp; support:</b> LAN, TCP/IP, structured cabling, fiber optics, Windows and Linux</p>
+  <p><b>Office:</b> advanced Excel, Microsoft 365, Google Workspace, Microsoft Dynamics ERP</p>
+
+  <div class="cifras">
+    <h3>In numbers</h3>
+    <div class="num">≈1,500</div><p>automated tests in my ERP</p>
+    <div class="num">6+</div><p>vision models compared on real audits</p>
+    <div class="num">14</div><p>development and data certifications · 529+ hours</p>
+  </div>
+</aside>
+
+<main>
+  <div class="idioma"><a href="index.html">Español</a></div>
+  <h1>German Ernesto<br>Loáisiga Medina</h1>
+  <p class="cargo">Software developer · AI model evaluation · Python, PHP &amp; SQL</p>
+  <div class="enlaces">
+    <a href="https://github.com/loaisigager/erp-pos-caso-de-estudio">ERP on video</a>
+    <a href="https://github.com/loaisigager/asistente-sql-rag">SQL assistant with RAG</a>
+    <a href="https://github.com/loaisigager/texto-a-sql-cloudflare">Text to SQL on Cloudflare</a>
+    <a class="solo-web" href="CV_German_Loaisiga_Medina_EN.pdf">Download PDF</a>
+  </div>
+
+  <h2>About me</h2>
+  <p>I come from electronics and telecom: nearly 20 years installing networks, fiber and security systems, and troubleshooting failures on site. In 2024 I brought that way of working to software.</p>
+  <p>I built an <b>ERP/POS in Laravel and PostgreSQL</b> that a meat distributor uses every day. In 2026 I automated end to end the retail audits I review, with <b>Python, vision models and a script that fills the survey on the phone through adb + uiautomator, monitored with scrcpy</b>.</p>
+  <p>That work taught me to distrust models methodically: I test them on real cases, log each failure with its evidence and turn it into a rule or a test.</p>
+
+  <div class="caja">
+    <h2>LLM evaluation in practice</h2>
+    <p><b>Compared 6+ vision models</b> (Claude Haiku, Kimi, Qwen, GLM, DeepSeek) on the same real audits. I logged their failure modes: invented prices, out-of-range coordinates, brand and size confusion, reasoning that used up <code>max_tokens</code> and self-contradicting answers.</p>
+    <p><b>Turned each failure into a fix:</b></p>
+    <ul>
+      <li>3-read consensus, flagged “REVIEW” when the reads disagree;</li>
+      <li>reference sheets, which raised recognized products from 62% to 82% in one test;</li>
+      <li>validation rules in code and human review where the model is unreliable.</li>
+    </ul>
+    <p><b>Measured cost and tokens:</b> a multi-agent setup used ≈20× the tokens of a single call, with similar quality.</p>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="puesto">
+    <div class="t"><b>Audit Automation &amp; AI Analyst</b><span>Remote · 2026 – present</span></div>
+    <p class="sub">Market-research firm · retail execution audits (Honduras and Chile)</p>
+    <ul>
+      <li><b>End-to-end Python pipeline</b> (≈6,400 lines): downloads photos and answers from Azure Blob, filters by channel and GPS, drafts each audit with vision models and runs a rule-based consistency validator.</li>
+      <li><b>Automatic survey filling on the phone</b> through adb + uiautomator, monitored with scrcpy: it reads each screen, answers from the reviewed Excel, checks every selection and stops on anything unknown.</li>
+      <li><b>Product catalog web app with ≈1,000 SKUs</b>, photos and SQLite FTS5 search, usable from the phone over Wi-Fi.</li>
+    </ul>
+  </div>
+  <div class="puesto">
+    <div class="t"><b>Software Developer · Business Applications</b><span>Freelance · 2024 – present</span></div>
+    <ul>
+      <li><b>ERP/POS in Laravel 13, Livewire and PostgreSQL</b> for a meat distributor: FIFO lot inventory and stock ledger across warehouses, purchasing, sales and invoicing. ≈43k lines and ≈340 commits in 2026.</li>
+      <li>Layered architecture (DDD-lite), <b>≈1,500 automated tests</b> (Pest), PHPStan and mutation testing; materialized views, queues and WebSockets.</li>
+      <li><b>Natural-language-to-SQL chat</b> with 5 interchangeable LLM providers, a SELECT-only validator, a table whitelist and a read-only database role.</li>
+      <li>AI assistant inside Excel (Python + xlwings): a chat panel that runs formulas, pivot tables, charts and data cleanup.</li>
+    </ul>
+  </div>
+  <div class="puesto">
+    <div class="t"><b>Fleet Route Planner</b><span>DICEGSA · 2021 – 2023</span></div>
+    <p class="sub">B2B distribution routes; dispatch control and reports in Excel and Microsoft Dynamics ERP.</p>
+  </div>
+  <div class="puesto">
+    <div class="t"><b>IT Support Technician</b><span>Autonica S.A. · 2018 – 2019</span></div>
+    <p class="sub">On-site and remote support for the company's users; equipment, systems and access setup; hardware, software and network troubleshooting.</p>
+  </div>
+  <div class="breve">
+    <div class="fila"><span><b>Electronic security support and supervisor</b> · G4S Nicaragua</span><span>2016 – 2018</span></div>
+    <div class="fila"><span><b>Electronic security technician</b> (Honeywell access control) · Ultranic</span><span>2015 – 2016</span></div>
+    <div class="fila"><span><b>Telecom technician</b> (structured cabling and LAN) · Servytel S.A.</span><span>2013 – 2014</span></div>
+    <div class="fila"><span><b>Hardware and software support technician</b> · Centro de Servicio en Computación</span><span>2007 – 2009</span></div>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="proyectos">
+    <div class="proy"><b>ERP/POS for a meat distributor</b>
+      <div class="meta">PHP 8.4 · Laravel 13 · Livewire · PostgreSQL · Pest</div>
+      <p>FIFO lots with average cost, sales voided with an audit trail, read-only SQL AI chat. Private code; case study with videos and psql checks.</p>
+      <a class="ver" href="https://github.com/loaisigager/erp-pos-caso-de-estudio">See the case study →</a></div>
+    <div class="proy"><b>Retail audit automation</b>
+      <div class="meta">Python · OpenCV · Azure Blob · vision LLMs · adb + uiautomator · scrcpy</div>
+      <p>Vision-model drafts, 3-read consensus and a script that drives the Android phone screen by screen.</p>
+      <a class="ver" href="https://github.com/loaisigager/auditorias-ia-caso-de-estudio">See the case study →</a></div>
+    <div class="proy"><b>SQL assistant with RAG</b>
+      <div class="meta">Python · FastAPI · FAISS · Groq · pytest · GitHub Actions</div>
+      <p>Spanish questions to SQL, with read-only validation, a synthetic database, 25 tests and a model evaluation with and without RAG.</p>
+      <a class="ver" href="https://github.com/loaisigager/asistente-sql-rag">See the repository →</a></div>
+    <div class="proy"><b>Text to SQL on Cloudflare Workers</b>
+      <div class="meta">TypeScript · Next.js 16 · Workers AI · D1 · KV</div>
+      <p>Cached schema, per-query token and cost metrics, and a read-only filter before anything runs.</p>
+      <a class="ver" href="https://github.com/loaisigager/texto-a-sql-cloudflare">See the repository →</a></div>
+    <div class="proy"><b>Dashboard with secure authentication</b>
+      <div class="meta">Next.js · NextAuth v5 · OAuth · PostgreSQL (Neon) · Vitest</div>
+      <p>Sign-in with credentials or an external account, zod validation, CSRF protection and local HTTPS with Caddy and ngrok.</p></div>
+    <div class="proy"><b>Local models and vision OCR</b>
+      <div class="meta">llama.cpp · quantized GGUF models · Ollama</div>
+      <p>Offline text-to-SQL with no API cost, and scanned PDFs to Markdown with formulas.</p></div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="fila"><span><b>Electronic Engineering</b>, studied through the 5th year, no degree · Universidad Nacional de Ingeniería (UNI)</span><span>until 2014</span></div>
+  <div class="fila"><span><b>Technical Specialist in Fleet Management</b> · INATEC</span><span>2022</span></div>
+  <div class="fila"><span><b>Advanced Data Analyst</b> (in progress, ≈210 h): SQL, Python, statistics, Excel 365 and Power Query</span><span>2026 – 2027</span></div>
+
+  <h2>Certifications</h2>
+  <div class="fila"><span><b>Building with the Claude API</b> · Anthropic Academy</span><span>2026</span></div>
+  <div class="fila"><span><b>React Foundations</b> and <b>Next.js App Router Fundamentals</b> · Vercel</span><span>2026</span></div>
+  <div class="fila"><span><b>Advanced SQL</b> and <b>Python</b> · Kaggle Learn</span><span>2026</span></div>
+  <div class="fila"><span><b>Network Infrastructure</b> (grade 99) and <b>LAN Services</b> (94) · INATEC</span><span>2026</span></div>
+  <div class="fila"><span><b>Web Development with HTML and JavaScript</b> · INATEC · 80 h</span><span>2025</span></div>
+  <div class="fila"><span><b>PHP and MySQL</b> (70 h) and <b>Database Design</b> (188 h) · INATEC</span><span>2024</span></div>
+  <div class="fila"><span><b>Advanced Excel, Financial Excel and Pivot Tables</b> · INATEC · 130 h</span><span>2021 – 2022</span></div>
+  <div class="fila"><span><b>Data Networks Technician</b> · Carlos Slim Foundation · 61 h · grade 9.77</span><span>2016</span></div>
+  <div class="fila"><span>Honeywell access control (6 courses) · Fiber optic installer (Carlos Slim Foundation)</span><span>2015</span></div>
+  <div class="fila"><span>LAN networks, Quest Technology with BICSI endorsement · Fiber optics, CERTITEL/BICSI (48 h)</span><span>2012 – 2014</span></div>
+
+  <p class="pie">Original certificates available for verification · Claude API badge: <a href="https://academy.claude.com/verify/30ae10d56b85a9d57b93257257d41346">academy.claude.com/verify/30ae10d5…</a></p>
+</main>
+</div>
+</body>
+</html>
