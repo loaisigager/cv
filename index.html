@@ -6,6 +6,15 @@
 <title>German Loáisiga Medina · CV</title>
 <meta name="description" content="Desarrollador de software: Python, PHP, SQL e IA. Managua, Nicaragua, 100 % remoto.">
 <link rel="stylesheet" href="style.css">
+<script>
+  // Tema antes de pintar: lo guardado, o el del sistema
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('tema'); } catch (e) {}
+    if (t !== 'oscuro' && t !== 'claro') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro';
+    document.documentElement.dataset.tema = t;
+  })();
+</script>
 </head>
 <body>
 <div class="hoja">
@@ -50,7 +59,15 @@
 </aside>
 
 <main>
-  <div class="idioma"><a href="en.html">English</a></div>
+  <div class="idioma"><a href="en.html">English</a>
+    <button class="tema" type="button" role="switch" aria-checked="false" aria-label="Modo oscuro" title="Modo oscuro">
+      <span class="estrellas"></span>
+      <span class="perilla">
+        <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="luna" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/></svg>
+      </span>
+    </button>
+  </div>
   <h1>German Ernesto<br>Loáisiga Medina</h1>
   <p class="cargo">Desarrollador de software · Evaluación de modelos de IA · Python, PHP y SQL</p>
   <div class="enlaces">
@@ -157,5 +174,24 @@
   <p class="pie">Certificados originales disponibles para su verificación · Insignia Claude API: <a href="https://academy.claude.com/verify/30ae10d56b85a9d57b93257257d41346">academy.claude.com/verify/30ae10d5…</a></p>
 </main>
 </div>
+<script>
+  (function () {
+    var raiz = document.documentElement, boton = document.querySelector('.tema');
+    function pintar() { boton.setAttribute('aria-checked', raiz.dataset.tema === 'oscuro'); }
+    pintar();
+    boton.addEventListener('click', function () {
+      raiz.classList.add('con-transicion');
+      raiz.dataset.tema = raiz.dataset.tema === 'oscuro' ? 'claro' : 'oscuro';
+      try { localStorage.setItem('tema', raiz.dataset.tema); } catch (e) {}
+      pintar();
+    });
+    // Si el visitante no eligió, seguir al sistema
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+      var guardado = null;
+      try { guardado = localStorage.getItem('tema'); } catch (err) {}
+      if (!guardado) { raiz.classList.add('con-transicion'); raiz.dataset.tema = e.matches ? 'oscuro' : 'claro'; pintar(); }
+    });
+  })();
+</script>
 </body>
 </html>
