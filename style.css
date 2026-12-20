@@ -137,7 +137,8 @@ main li { margin:0 0 4px; }
   main ul { padding-left:14px; margin-top:2px; }
   main li { margin-bottom:1px; }
   .breve div { margin-bottom:2px; }
-  .proyectos { gap:5px; }
+  .proyectos { grid-template-columns:1fr 1fr; gap:6px; }
+  .proy:last-child:nth-child(odd) { grid-column:1 / -1; }
   .proy { padding:5px 9px; break-inside:avoid; }
   .proy p { font-size:8.7pt; margin:0 0 1px; line-height:1.25; }
   .proy .meta { margin:0 0 2px; }
