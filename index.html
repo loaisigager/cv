@@ -6,6 +6,8 @@
 <title>German Loáisiga Medina · CV</title>
 <meta name="description" content="Desarrollador de software: Python, PHP, SQL e IA. Managua, Nicaragua, 100 % remoto.">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="efectos.css" media="screen">
+<script src="efectos.js" defer></script>
 <script>
   // Tema antes de pintar: lo guardado, u oscuro por defecto
   (function () {
@@ -20,6 +22,7 @@
 <div class="hoja">
 <aside>
   <div class="foto"><img src="foto.jpg" alt="German Loáisiga Medina"></div>
+  <div class="datos">
 
   <h3>Contacto</h3>
   <p>Managua, Nicaragua (UTC−6)</p>
@@ -57,9 +60,11 @@
     <div class="num">6+</div><p>modelos de visión comparados en auditorías reales</p>
     <div class="num">14</div><p>certificaciones de desarrollo y datos · 529+ horas</p>
   </div>
+  </div>
 </aside>
 
 <main>
+  <header class="cabeza">
   <div class="idioma"><a href="en.html">English</a>
     <button class="tema" type="button" role="switch" aria-checked="false" aria-label="Modo oscuro" title="Modo oscuro">
       <span class="estrellas"></span>
@@ -79,6 +84,18 @@
     <a class="solo-web" href="CV_German_Loaisiga_Medina_ES.pdf">Descargar PDF</a>
   </div>
 
+  <div class="contacto-movil">
+    <a href="mailto:loaisigager@gmail.com">Correo</a>
+    <a href="https://www.linkedin.com/in/german-lo%C3%A1isiga-medina-068500456">LinkedIn</a>
+    <a href="https://github.com/loaisigager">GitHub</a>
+  </div>
+  <div class="salidas">
+    <a class="c1" href="#erp"><b>ERP/POS</b><span>en uso diario en una distribuidora</span></a>
+    <a class="c2" href="#ia"><b>Automatización con IA</b><span>Python + modelos de visión</span></a>
+    <a class="c3" href="#datos"><b>Ciclo de datos completo</b><span>de la obtención a la entrega</span></a>
+  </div>
+  </header>
+
   <h2>Sobre mí</h2>
   <p>Vengo de la electrónica y las telecomunicaciones: casi 20 años instalando redes, fibra y sistemas de seguridad, y diagnosticando fallas en sitio. En 2024 llevé esa forma de trabajar al software.</p>
   <p>Construí un <b>ERP/POS en Laravel y PostgreSQL</b> que usa a diario una distribuidora de carnes. En 2026 automaticé de punta a punta las auditorías de punto de venta que reviso, con <b>Python, modelos de visión y un script que llena la encuesta en el celular con adb + uiautomator, supervisado con scrcpy</b>.</p>
@@ -96,19 +113,20 @@
     <p><b>Medí costo y tokens:</b> un esquema multiagente gastaba ≈20 veces los tokens de una sola llamada, con calidad parecida.</p>
   </div>
 
-  <div class="caja">
+  <div class="caja" id="datos">
     <h2>Análisis de datos: el ciclo completo</h2>
-    <ul>
-      <li><b>Obtención:</b> SQL en PostgreSQL, MySQL y SQLite; hojas de Excel y archivos en Azure Blob.</li>
-      <li><b>Tratamiento:</b> revisión de tipos, vacíos y duplicados, limpieza de textos y reglas que marcan datos incoherentes.</li>
-      <li><b>Modelado:</b> base PostgreSQL de 37 tablas y vistas, con 3 vistas materializadas para analítica.</li>
-      <li><b>Análisis:</b> ventas por período, margen y rotación de inventario en SQL; estadística descriptiva en Excel.</li>
-      <li><b>Entrega:</b> panel de BI, tablas dinámicas, gráficos, exportación a Excel e informe ejecutivo con IA.</li>
+    <ul class="ciclo">
+      <li><b>Obtención<span class="dp">:</span></b> SQL en PostgreSQL, MySQL y SQLite; hojas de Excel y archivos en Azure Blob.</li>
+      <li><b>Tratamiento<span class="dp">:</span></b> revisión de tipos, vacíos y duplicados, limpieza de textos y reglas que marcan datos incoherentes.</li>
+      <li><b>Modelado<span class="dp">:</span></b> base PostgreSQL de 37 tablas y vistas, con 3 vistas materializadas para analítica.</li>
+      <li><b>Análisis<span class="dp">:</span></b> ventas por período, margen y rotación de inventario en SQL; estadística descriptiva en Excel.</li>
+      <li><b>Entrega<span class="dp">:</span></b> panel de BI, tablas dinámicas, gráficos, exportación a Excel e informe ejecutivo con IA.</li>
     </ul>
   </div>
 
   <h2>Experiencia</h2>
-  <div class="puesto">
+  <div class="linea">
+  <div class="puesto" id="ia">
     <div class="t"><b>Analista de Auditorías y Automatización con IA</b><span>Teletrabajo · 2026 – hoy</span></div>
     <p class="sub">Consultora de investigación de mercados · auditorías en punto de venta (Honduras y Chile)</p>
     <ul>
@@ -117,7 +135,7 @@
       <li><b>Catálogo web de ≈1.000 productos</b> con fotos y búsqueda SQLite FTS5, usable desde el celular por wifi.</li>
     </ul>
   </div>
-  <div class="puesto">
+  <div class="puesto" id="erp">
     <div class="t"><b>Desarrollador de Software · Aplicaciones de Gestión</b><span>Freelance · 2024 – hoy</span></div>
     <ul>
       <li><b>ERP/POS en Laravel 13, Livewire y PostgreSQL</b> para una distribuidora de carnes: inventario por lotes FIFO y kardex en varios almacenes, compras, ventas y facturación. ≈43.000 líneas y ≈340 commits en 2026.</li>
@@ -139,6 +157,7 @@
     <div class="fila"><span><b>Técnico de seguridad electrónica</b> (control de acceso Honeywell) · Ultranic</span><span>2015 – 2016</span></div>
     <div class="fila"><span><b>Técnico en telecomunicaciones</b> (cableado estructurado y LAN) · Servytel S.A.</span><span>2013 – 2014</span></div>
     <div class="fila"><span><b>Técnico de soporte de hardware y software</b> · Centro de Servicio en Computación</span><span>2007 – 2009</span></div>
+  </div>
   </div>
 
   <h2>Proyectos</h2>

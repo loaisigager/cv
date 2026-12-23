@@ -39,6 +39,9 @@ aside li { font-size:15px; margin:0 0 5px; }
 .num { font-size:34px; font-weight:800; line-height:1; margin-top:12px; }
 .num + p { color:#cfd8e6; }
 
+/* Solo en la web: los muestra efectos.css */
+.cables, .salidas, .contacto-movil { display:none; }
+
 /* Contenido */
 main { padding:40px 44px; }
 .idioma { float:right; font-size:14px; display:flex; align-items:center; gap:14px; margin-left:16px; }

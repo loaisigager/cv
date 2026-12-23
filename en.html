@@ -6,6 +6,8 @@
 <title>German Loáisiga Medina · CV</title>
 <meta name="description" content="Software developer: Python, PHP, SQL and AI. Managua, Nicaragua, 100% remote.">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="efectos.css" media="screen">
+<script src="efectos.js" defer></script>
 <script>
   // Tema antes de pintar: lo guardado, u oscuro por defecto
   (function () {
@@ -20,6 +22,7 @@
 <div class="hoja">
 <aside>
   <div class="foto"><img src="foto.jpg" alt="German Loáisiga Medina"></div>
+  <div class="datos">
 
   <h3>Contact</h3>
   <p>Managua, Nicaragua (UTC−6)</p>
@@ -57,9 +60,11 @@
     <div class="num">6+</div><p>vision models compared on real audits</p>
     <div class="num">14</div><p>development and data certifications · 529+ hours</p>
   </div>
+  </div>
 </aside>
 
 <main>
+  <header class="cabeza">
   <div class="idioma"><a href="index.html">Español</a>
     <button class="tema" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Dark mode">
       <span class="estrellas"></span>
@@ -79,6 +84,18 @@
     <a class="solo-web" href="CV_German_Loaisiga_Medina_EN.pdf">Download PDF</a>
   </div>
 
+  <div class="contacto-movil">
+    <a href="mailto:loaisigager@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/german-lo%C3%A1isiga-medina-068500456">LinkedIn</a>
+    <a href="https://github.com/loaisigager">GitHub</a>
+  </div>
+  <div class="salidas">
+    <a class="c1" href="#erp"><b>ERP/POS</b><span>in daily use by a distributor</span></a>
+    <a class="c2" href="#ia"><b>AI automation</b><span>Python + vision models</span></a>
+    <a class="c3" href="#datos"><b>Full data cycle</b><span>from collection to delivery</span></a>
+  </div>
+  </header>
+
   <h2>About me</h2>
   <p>I come from electronics and telecom: nearly 20 years installing networks, fiber and security systems, and troubleshooting failures on site. In 2024 I brought that way of working to software.</p>
   <p>I built an <b>ERP/POS in Laravel and PostgreSQL</b> that a meat distributor uses every day. In 2026 I automated end to end the retail audits I review, with <b>Python, vision models and a script that fills the survey on the phone through adb + uiautomator, monitored with scrcpy</b>.</p>
@@ -96,19 +113,20 @@
     <p><b>Measured cost and tokens:</b> a multi-agent setup used ≈20× the tokens of a single call, with similar quality.</p>
   </div>
 
-  <div class="caja">
+  <div class="caja" id="datos">
     <h2>Data analysis: the full cycle</h2>
-    <ul>
-      <li><b>Collection:</b> SQL on PostgreSQL, MySQL and SQLite; Excel workbooks and files in Azure Blob.</li>
-      <li><b>Cleaning:</b> checks for types, blanks and duplicates, text cleanup and rules that flag inconsistent data.</li>
-      <li><b>Modeling:</b> a PostgreSQL database with 37 tables and views, including 3 materialized views for analytics.</li>
-      <li><b>Analysis:</b> sales by period, margin and inventory turnover in SQL; descriptive statistics in Excel.</li>
-      <li><b>Delivery:</b> BI dashboard, pivot tables, charts, Excel export and an AI-written executive report.</li>
+    <ul class="ciclo">
+      <li><b>Collection<span class="dp">:</span></b> SQL on PostgreSQL, MySQL and SQLite; Excel workbooks and files in Azure Blob.</li>
+      <li><b>Cleaning<span class="dp">:</span></b> checks for types, blanks and duplicates, text cleanup and rules that flag inconsistent data.</li>
+      <li><b>Modeling<span class="dp">:</span></b> a PostgreSQL database with 37 tables and views, including 3 materialized views for analytics.</li>
+      <li><b>Analysis<span class="dp">:</span></b> sales by period, margin and inventory turnover in SQL; descriptive statistics in Excel.</li>
+      <li><b>Delivery<span class="dp">:</span></b> BI dashboard, pivot tables, charts, Excel export and an AI-written executive report.</li>
     </ul>
   </div>
 
   <h2>Experience</h2>
-  <div class="puesto">
+  <div class="linea">
+  <div class="puesto" id="ia">
     <div class="t"><b>Audit Automation &amp; AI Analyst</b><span>Remote · 2026 – present</span></div>
     <p class="sub">Market-research firm · retail execution audits (Honduras and Chile)</p>
     <ul>
@@ -117,7 +135,7 @@
       <li><b>Product catalog web app with ≈1,000 SKUs</b>, photos and SQLite FTS5 search, usable from the phone over Wi-Fi.</li>
     </ul>
   </div>
-  <div class="puesto">
+  <div class="puesto" id="erp">
     <div class="t"><b>Software Developer · Business Applications</b><span>Freelance · 2024 – present</span></div>
     <ul>
       <li><b>ERP/POS in Laravel 13, Livewire and PostgreSQL</b> for a meat distributor: FIFO lot inventory and stock ledger across warehouses, purchasing, sales and invoicing. ≈43k lines and ≈340 commits in 2026.</li>
@@ -139,6 +157,7 @@
     <div class="fila"><span><b>Electronic security technician</b> (Honeywell access control) · Ultranic</span><span>2015 – 2016</span></div>
     <div class="fila"><span><b>Telecom technician</b> (structured cabling and LAN) · Servytel S.A.</span><span>2013 – 2014</span></div>
     <div class="fila"><span><b>Hardware and software support technician</b> · Centro de Servicio en Computación</span><span>2007 – 2009</span></div>
+  </div>
   </div>
 
   <h2>Projects</h2>
