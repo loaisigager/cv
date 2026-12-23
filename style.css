@@ -115,7 +115,7 @@ main li { margin:0 0 4px; }
      El aire de arriba y abajo lo pone cada columna y se repite en cada hoja (clone). */
   @page { size:Letter; margin:0; }
   body::before { content:''; position:fixed; left:0; top:0; width:2.3in; height:100vh; background:var(--lateral); }
-  body { background:#fff; font-size:9.2pt; line-height:1.3; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body { background:#fff; font-size:9.2pt; line-height:1.24; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
   .hoja { position:relative; max-width:none; margin:0; box-shadow:none; border-radius:0; overflow:visible; background:none; grid-template-columns:2.3in 1fr; }
   aside, main { -webkit-box-decoration-break:clone; box-decoration-break:clone; }
   aside { background:none; padding:0.32in 0.22in 0.25in 0.26in; }
@@ -145,9 +145,12 @@ main li { margin:0 0 4px; }
   .proy { padding:5px 9px; break-inside:avoid; }
   .proy p { font-size:8.7pt; margin:0 0 1px; line-height:1.25; }
   .proy .meta { margin:0 0 2px; }
+  .proy .ver { font-size:8.6pt; }
   .fila { margin-bottom:1px; }
   .pie { margin-top:10px; }
-  .puesto, .fila { break-inside:avoid; }
+  /* Un puesto largo puede seguir en la otra hoja, pero sin cortar un punto ni dejar solo el título */
+  .puesto li, .fila { break-inside:avoid; }
+  .puesto .t, .puesto .t + .sub { break-after:avoid; }
   h2 { break-after:avoid; }
   .cifras { break-inside:avoid; }
   .cifras h3 { margin-top:0; }
